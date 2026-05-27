@@ -17,9 +17,8 @@
 
 Third-year IT student at **Singapore Polytechnic** (Project INC) building and shipping full-stack web applications for real industry clients. I work across the full SDLC — from database design and API integration to responsive frontend delivery — with a focus on solutions that address real business needs.
 
-- 🔭 Currently building **LabScriptor** — a voice-driven lab workspace for SP students
+- 🔭 Currently building **LabScriptor** — a voice-driven lab workspace for students
 - 🌱 Currently deepening my skills in **AWS** and cloud infrastructure
-- 🍃 **Apple Developer Society, SP** — Operations Sub-Committee, mentoring Swift beginners
 - 🎓 Diploma in Information Technology (Project INC) · Singapore Polytechnic · 2024–2027
 - 🌏 Based in **Singapore** · English & Burmese
 
@@ -57,7 +56,7 @@ Third-year IT student at **Singapore Polytechnic** (Project INC) building and sh
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=h0uxf&theme=tokyonight&hide_border=true&layout=compact&count_private=true&langs_count=8" height="165"/>
 </div>
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=h0uxf&theme=tokyonight&hide_border=true&mode=weekly" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=h0uxf&theme=tokyonight&hide_border=true" height="165"/>
 </div>
 
 <br/>
