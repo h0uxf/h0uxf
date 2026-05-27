@@ -51,9 +51,7 @@ Third-year IT student at **Singapore Polytechnic** (Project INC) building and sh
 ## 📊 github stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=h0uxf&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&rank_icon=github" height="165"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=h0uxf&theme=tokyonight&hide_border=true&layout=compact&count_private=true&langs_count=8" height="165"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=h0uxf&theme=tokyonight&no-frame=true&column=7&margin-w=4" width="100%"/>
 </div>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=h0uxf&theme=tokyonight&hide_border=true" height="165"/>
